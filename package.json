@@ -8,7 +8,8 @@
     "build": "tsc",
     "start": "node dist/server.js",
     "preview:csv": "ts-node-dev --transpile-only --exit-child src/scripts/previewCsv.ts",
-    "preview:normalization": "ts-node-dev --transpile-only --exit-child src/scripts/previewNormalization.ts"
+    "preview:normalization": "ts-node-dev --transpile-only --exit-child src/scripts/previewNormalization.ts",
+    "ingest:csv": "ts-node-dev --transpile-only --exit-child src/scripts/ingestCsv.ts"  
   },
   "keywords": [],
   "author": "",
