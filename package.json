@@ -9,13 +9,15 @@
     "start": "node dist/server.js",
     "preview:csv": "ts-node-dev --transpile-only --exit-child src/scripts/previewCsv.ts",
     "preview:normalization": "ts-node-dev --transpile-only --exit-child src/scripts/previewNormalization.ts",
-    "ingest:csv": "ts-node-dev --transpile-only --exit-child src/scripts/ingestCsv.ts"  
+    "ingest:csv": "ts-node-dev --transpile-only --exit-child src/scripts/ingestCsv.ts",
+    "preview:reconciliation": "ts-node-dev --transpile-only --exit-child src/scripts/previewReconciliation.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "csv-parse": "^6.2.1",
+    "decimal.js": "^10.6.0",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "mongoose": "^9.6.3"

@@ -20,7 +20,7 @@ const transactionSchema = new Schema({
     timestamp: { type: Date },
     type: { type: String },
     asset: { type: String },
-    quantiy: { type: String },
+    quantity: { type: String },
     status: { type: String, enum: ["VALID", "INVALID"], required: true },
     issues: { type: [String], default: [] },
 }, {
